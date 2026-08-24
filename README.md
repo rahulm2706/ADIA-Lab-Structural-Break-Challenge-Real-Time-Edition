@@ -1,5 +1,5 @@
 # ADIA-Lab-Structural-Break-Challenge-Real-Time-Edition
-Problem Statement
+# Problem Statement
 The task of this competition is to monitor a univariate time series in real time and, at each new observation, quantify whether a permanent structural break has already occurred somewhere up to that point.
 
 Each series is comprised of a long historical segment (1,000 to 5,000 observations, with no break), and an online segment (10 to 1,000 observations, possibly with a structural break).
